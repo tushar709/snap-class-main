@@ -1,1 +1,1 @@
-
+"""SnapClass source package."""
