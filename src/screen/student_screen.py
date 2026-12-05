@@ -129,9 +129,9 @@ def student_screen():
     if photo_source:
         img = np.array(Image.open(photo_source)) # covert image into numpy array
 
-    photo_source = st.camera_input(
-         "Position your face in the center"
-     )
+    # photo_source = st.camera_input(
+    #      "Position your face in the center"
+    #  )
 
     if photo_source is not None:
 
