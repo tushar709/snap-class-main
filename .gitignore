@@ -1,4 +1,4 @@
-﻿venv/
+venv/
 .venv/
 __pycache__/
 *.pyc
@@ -7,3 +7,5 @@ __pycache__/
 .vscode/
 .idea/
 node_modules/
+.streamlit/secrets.toml
+.streamlit/streamlit.toml
